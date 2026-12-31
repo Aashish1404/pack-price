@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pack Price | Which pack costs less?</title><link rel="stylesheet" href="style.css">
+<main><header><b><i>◆</i> Pack Price</b><small>● &nbsp; Offline ready</small></header>
+<h1>Which pack costs less?</h1><p>Rank grocery offers by unit price, including multipacks and different pack sizes.</p>
+<form id="form"><label>Offers · one per line<textarea id="offers" rows="5" placeholder="Brand A, 180, 500, g, 2"></textarea></label>
+<small>Name, total price, size per pack, unit, pack count (optional)</small>
+<label>Currency symbol<input id="currency" value="₹" maxlength="6"></label>
+<nav><button>Compare</button><button type="button" id="demo">Try example</button><button type="reset">Clear</button></nav></form>
+<section hidden id="result" aria-live="polite"><h2 id="summary"></h2><div id="details"></div><nav><button id="save">Save text</button><button onclick="window.print()">Print</button></nav></section>
+<footer>Processed on your device &nbsp; / &nbsp; No uploads</footer></main>
+<script src="core.js"></script><script src="app.js"></script></html>
