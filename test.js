@@ -1,0 +1,5 @@
+const assert=require('node:assert/strict'), calculate=require('./core.js')
+assert.equal(calculate('A,5,250,ml,2\nB,11,1,L')[0].rate,10)
+assert.equal(calculate('A,5,1,kg\nB,1,100,g')[1].rate,10)
+assert.equal(calculate('A,5,2,pc\nB,6,3,pc')[0].name,'B')
+for(const line of ['B,1,0,g','B,2,2,L','B,2,1,g,1.5','B,2,1,oz']) assert.throws(()=>calculate('A,1,1,g\n'+line))
